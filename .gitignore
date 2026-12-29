@@ -1,0 +1,10 @@
+# Build outputs and local test artifacts
+/*.exe
+/*.ico
+/*.png
+/*.xml
+/*.new
+*.user
+.vs/
+bin/
+obj/
